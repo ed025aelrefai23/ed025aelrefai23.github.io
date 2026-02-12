@@ -1,0 +1,39 @@
+nav a {
+	display:inline-block;
+	width:100px;
+	padding:10px;
+	background-color:black;
+	text-decoration: none;
+	color:white;
+}
+nav a:visited{
+	color:white;
+
+}
+
+.leftimg{
+	float:left;
+
+}
+.rightImg{
+	float:left;
+	
+}
+	
+body{
+	background-color:green;
+}
+	
+main{
+	color:white;
+	font-size:25pt
+
+}
+	
+.ImageWithCaption img{
+	float:left;
+}
+
+.ImageWithCaption{
+	clear:both;;
+}
